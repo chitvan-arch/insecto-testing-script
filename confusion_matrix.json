@@ -1,0 +1,77 @@
+{
+  "attacus_atlas": {
+    "antheraea_assamensis": 1
+  },
+  "automeris_io": {
+    "acronicta_insularis": 1
+  },
+  "charidotella_sexpunctata": {
+    "capraita_subvittata": 1
+  },
+  "chrysochroa_buqueti": {
+    "chrysaeglia_magnifica": 1
+  },
+  "cicindela_scutellaris": {
+    "cicindela_hirticollis": 1
+  },
+  "corydalus_cornutus": {
+    "atlanticus_testaceus": 1
+  },
+  "danaus_plexippus": {
+    "bombus_nevadensis": 1
+  },
+  "drosophila_melanogaster": {
+    "drosophila_busckii": 1
+  },
+  "dryocampa_rubicunda": {
+    "anisota_senatoria": 1
+  },
+  "ephemera_vulgata": {
+    "chrysopa_abbreviata": 1
+  },
+  "euborellia_annulipes": {
+    "anisolabis_maritima": 1
+  },
+  "gastrophysa_viridula": {
+    "chrysolina_graminis": 1
+  },
+  "hemaris_thysbe": {
+    "ancyloxypha_numitor": 1
+  },
+  "hymenopus_coronatus": {
+    "cephonodes_hylas": 1
+  },
+  "lepisma_saccharinum": {
+    "anisolabis_maritima": 1
+  },
+  "libellula_saturata": {
+    "erythrodiplax_basifusca": 1
+  },
+  "magicicada_septendecim": {
+    "chrysoperla_rufilabris": 1
+  },
+  "morpho_menelaus": {
+    "battus_ingenuus": 1
+  },
+  "periplaneta_americana": {
+    "blatta_orientalis": 1
+  },
+  "pezotettix_giornae": {
+    "aiolopus_strepens": 1
+  },
+  "phymateus_viridipes": {
+    "cymatomera_denticollis": 1
+  },
+  "pulchriphyllium_bioculatum": {
+    "eudocima_hypermnestra": 1
+  },
+  "reticulitermes_flavipes": {
+    "lasius_americanus": 1
+  },
+  "scarabaeus_sacer": {
+    "dermestes_sardous": 1
+  },
+  "sphaerocoris_annulus": {
+    "cantao_ocellatus": 1
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "species": "danaus_plexippus",
+    "failures": 1
+  },
+  {
+    "species": "ephemera_vulgata",
+    "failures": 1
+  },
+  {
+    "species": "scarabaeus_sacer",
+    "failures": 1
+  }
+]

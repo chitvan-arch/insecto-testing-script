@@ -1,0 +1,176 @@
+[
+  {
+    "genus": "apis",
+    "total": 1,
+    "top1Accuracy": "100.00",
+    "top5Accuracy": "100.00"
+  },
+  {
+    "genus": "arilus",
+    "total": 1,
+    "top1Accuracy": "100.00",
+    "top5Accuracy": "100.00"
+  },
+  {
+    "genus": "chrysis",
+    "total": 1,
+    "top1Accuracy": "100.00",
+    "top5Accuracy": "100.00"
+  },
+  {
+    "genus": "euglossa",
+    "total": 1,
+    "top1Accuracy": "100.00",
+    "top5Accuracy": "100.00"
+  },
+  {
+    "genus": "attacus",
+    "total": 1,
+    "top1Accuracy": "0.00",
+    "top5Accuracy": "100.00"
+  },
+  {
+    "genus": "automeris",
+    "total": 1,
+    "top1Accuracy": "0.00",
+    "top5Accuracy": "100.00"
+  },
+  {
+    "genus": "charidotella",
+    "total": 1,
+    "top1Accuracy": "0.00",
+    "top5Accuracy": "100.00"
+  },
+  {
+    "genus": "chrysochroa",
+    "total": 1,
+    "top1Accuracy": "0.00",
+    "top5Accuracy": "100.00"
+  },
+  {
+    "genus": "cicindela",
+    "total": 1,
+    "top1Accuracy": "0.00",
+    "top5Accuracy": "100.00"
+  },
+  {
+    "genus": "corydalus",
+    "total": 1,
+    "top1Accuracy": "0.00",
+    "top5Accuracy": "100.00"
+  },
+  {
+    "genus": "danaus",
+    "total": 1,
+    "top1Accuracy": "0.00",
+    "top5Accuracy": "0.00"
+  },
+  {
+    "genus": "drosophila",
+    "total": 1,
+    "top1Accuracy": "0.00",
+    "top5Accuracy": "100.00"
+  },
+  {
+    "genus": "dryocampa",
+    "total": 1,
+    "top1Accuracy": "0.00",
+    "top5Accuracy": "100.00"
+  },
+  {
+    "genus": "ephemera",
+    "total": 1,
+    "top1Accuracy": "0.00",
+    "top5Accuracy": "0.00"
+  },
+  {
+    "genus": "euborellia",
+    "total": 1,
+    "top1Accuracy": "0.00",
+    "top5Accuracy": "100.00"
+  },
+  {
+    "genus": "gastrophysa",
+    "total": 1,
+    "top1Accuracy": "0.00",
+    "top5Accuracy": "100.00"
+  },
+  {
+    "genus": "hemaris",
+    "total": 1,
+    "top1Accuracy": "0.00",
+    "top5Accuracy": "100.00"
+  },
+  {
+    "genus": "hymenopus",
+    "total": 1,
+    "top1Accuracy": "0.00",
+    "top5Accuracy": "100.00"
+  },
+  {
+    "genus": "lepisma",
+    "total": 1,
+    "top1Accuracy": "0.00",
+    "top5Accuracy": "100.00"
+  },
+  {
+    "genus": "libellula",
+    "total": 1,
+    "top1Accuracy": "0.00",
+    "top5Accuracy": "100.00"
+  },
+  {
+    "genus": "magicicada",
+    "total": 1,
+    "top1Accuracy": "0.00",
+    "top5Accuracy": "100.00"
+  },
+  {
+    "genus": "morpho",
+    "total": 1,
+    "top1Accuracy": "0.00",
+    "top5Accuracy": "100.00"
+  },
+  {
+    "genus": "periplaneta",
+    "total": 1,
+    "top1Accuracy": "0.00",
+    "top5Accuracy": "100.00"
+  },
+  {
+    "genus": "pezotettix",
+    "total": 1,
+    "top1Accuracy": "0.00",
+    "top5Accuracy": "100.00"
+  },
+  {
+    "genus": "phymateus",
+    "total": 1,
+    "top1Accuracy": "0.00",
+    "top5Accuracy": "100.00"
+  },
+  {
+    "genus": "pulchriphyllium",
+    "total": 1,
+    "top1Accuracy": "0.00",
+    "top5Accuracy": "100.00"
+  },
+  {
+    "genus": "reticulitermes",
+    "total": 1,
+    "top1Accuracy": "0.00",
+    "top5Accuracy": "100.00"
+  },
+  {
+    "genus": "scarabaeus",
+    "total": 1,
+    "top1Accuracy": "0.00",
+    "top5Accuracy": "0.00"
+  },
+  {
+    "genus": "sphaerocoris",
+    "total": 1,
+    "top1Accuracy": "0.00",
+    "top5Accuracy": "100.00"
+  }
+]

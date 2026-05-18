@@ -1,0 +1,394 @@
+[
+  {
+    "_id": "68d12d7736b34cb6cac6bcaf",
+    "scientificName": "Ambrosiodmus obliquus",
+    "canonicalName": "ambrosiodmus_obliquus",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d787967363cebd358f9",
+    "scientificName": "Amphilita punctilinea",
+    "canonicalName": "amphilita_punctilinea",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d864d3d3f5c42762795",
+    "scientificName": "Atrusca capronae",
+    "canonicalName": "atrusca_capronae",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d8b2c1cac108bae5d78",
+    "scientificName": "Caryomyia deflexipili",
+    "canonicalName": "caryomyia_deflexipili",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d8b2c1cac108bae27ba",
+    "scientificName": "Chazeauiana undulata",
+    "canonicalName": "chazeauiana_undulata",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d8b2c1cac108bae4a25",
+    "scientificName": "Craspedolepta pulchella",
+    "canonicalName": "craspedolepta_pulchella",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d8b2c1cac108badda45",
+    "scientificName": "Cryptoscenea australiensis",
+    "canonicalName": "cryptoscenea_australiensis",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d8b2c1cac108bae0873",
+    "scientificName": "Cupressatia siskiyou",
+    "canonicalName": "cupressatia_siskiyou",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d8b2c1cac108bae2ef3",
+    "scientificName": "Curtos okinawanus",
+    "canonicalName": "curtos_okinawanus",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d8b2c1cac108badfb07",
+    "scientificName": "Dasineura pustulans",
+    "canonicalName": "dasineura_pustulans",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d8e675dca4877418106",
+    "scientificName": "Dasineura rosae",
+    "canonicalName": "dasineura_rosae",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d8d675dca4877415063",
+    "scientificName": "Dienerella ruficollis",
+    "canonicalName": "dienerella_ruficollis",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d8e675dca487741b20d",
+    "scientificName": "Dissomorphia australiaria",
+    "canonicalName": "dissomorphia_australiaria",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d8d675dca4877410767",
+    "scientificName": "Ectopsocus vachoni",
+    "canonicalName": "ectopsocus_vachoni",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d8d675dca4877417bb9",
+    "scientificName": "Elachiptera cornuta",
+    "canonicalName": "elachiptera_cornuta",
+    "genusVisibilityTag": "mixed",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d8d675dca48774121b2",
+    "scientificName": "Eratoneura carmini",
+    "canonicalName": "eratoneura_carmini",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d8e675dca4877418ef8",
+    "scientificName": "Euomma lateralis",
+    "canonicalName": "euomma_lateralis",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d901894e752cf75314e",
+    "scientificName": "Goniocloeus bimaculatus",
+    "canonicalName": "goniocloeus_bimaculatus",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d8f1894e752cf74a3c3",
+    "scientificName": "Hippuriphila modeeri",
+    "canonicalName": "hippuriphila_modeeri",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d8f1894e752cf749e6d",
+    "scientificName": "Hypoponera congrua",
+    "canonicalName": "hypoponera_congrua",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d8f1894e752cf747d3a",
+    "scientificName": "Leptocera fontinalis",
+    "canonicalName": "leptocera_fontinalis",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d9305d1ee6f4053bf74",
+    "scientificName": "Longitarsus bimaculatus",
+    "canonicalName": "longitarsus_bimaculatus",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d9205d1ee6f40537b31",
+    "scientificName": "Longitarsus echii",
+    "canonicalName": "longitarsus_echii",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d9205d1ee6f405343cc",
+    "scientificName": "Longitarsus nasturtii",
+    "canonicalName": "longitarsus_nasturtii",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d9205d1ee6f40539586",
+    "scientificName": "Longitarsus suspectus",
+    "canonicalName": "longitarsus_suspectus",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d9305d1ee6f4053a341",
+    "scientificName": "Lophodiplosis trifida",
+    "canonicalName": "lophodiplosis_trifida",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d9205d1ee6f405336bd",
+    "scientificName": "Macrolabis lamii",
+    "canonicalName": "macrolabis_lamii",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d9205d1ee6f40531fc7",
+    "scientificName": "Melikaiella tumifica",
+    "canonicalName": "melikaiella_tumifica",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d9205d1ee6f40538665",
+    "scientificName": "Neolasioptera erigerontis",
+    "canonicalName": "neolasioptera_erigerontis",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d9205d1ee6f40535f7c",
+    "scientificName": "Neomelicharia roseola",
+    "canonicalName": "neomelicharia_roseola",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d9205d1ee6f40534911",
+    "scientificName": "Nephus atramentarius",
+    "canonicalName": "nephus_atramentarius",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d9205d1ee6f40534441",
+    "scientificName": "Neuroterus clarkeae",
+    "canonicalName": "neuroterus_clarkeae",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d9205d1ee6f405399f1",
+    "scientificName": "Neuroterus umbilicatus",
+    "canonicalName": "neuroterus_umbilicatus",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d9470294aabfa2a23e2",
+    "scientificName": "Ophiomyia parda",
+    "canonicalName": "ophiomyia_parda",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d9570294aabfa2a54b3",
+    "scientificName": "Opostegoides gephyraea",
+    "canonicalName": "opostegoides_gephyraea",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d9470294aabfa2a2c11",
+    "scientificName": "Parchicola tibialis",
+    "canonicalName": "parchicola_tibialis",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d9570294aabfa2a6e51",
+    "scientificName": "Pemphigus betae",
+    "canonicalName": "pemphigus_betae",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d9470294aabfa2a2314",
+    "scientificName": "Perileptus japonicus",
+    "canonicalName": "perileptus_japonicus",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d9470294aabfa2a054f",
+    "scientificName": "Petalium debile",
+    "canonicalName": "petalium_debile",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d9570294aabfa2a85fd",
+    "scientificName": "Phyllonorycter sagitella",
+    "canonicalName": "phyllonorycter_sagitella",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d9570294aabfa2a40b4",
+    "scientificName": "Phytomyza origani",
+    "canonicalName": "phytomyza_origani",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d9570294aabfa2a848f",
+    "scientificName": "Phytomyza pullula",
+    "canonicalName": "phytomyza_pullula",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d9570294aabfa2a6821",
+    "scientificName": "Piras bicolor",
+    "canonicalName": "piras_bicolor",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d9570294aabfa2a663f",
+    "scientificName": "Plagiolepis xene",
+    "canonicalName": "plagiolepis_xene",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d98994b2ff54211e490",
+    "scientificName": "Pseudocollinella humida",
+    "canonicalName": "pseudocollinella_humida",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d97994b2ff542112dc4",
+    "scientificName": "Ragliodes delineatus",
+    "canonicalName": "ragliodes_delineatus",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d97994b2ff542114b17",
+    "scientificName": "Rhopalomyia erigerontis",
+    "canonicalName": "rhopalomyia_erigerontis",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d97994b2ff54211708e",
+    "scientificName": "Rhopalomyia medusirrasa",
+    "canonicalName": "rhopalomyia_medusirrasa",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d97994b2ff5421142ca",
+    "scientificName": "Rismethus squamiger",
+    "canonicalName": "rismethus_squamiger",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d97994b2ff542115c4a",
+    "scientificName": "Stigmella multispicata",
+    "canonicalName": "stigmella_multispicata",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d990601f702ec7a36f2",
+    "scientificName": "Stigmella prunifoliella",
+    "canonicalName": "stigmella_prunifoliella",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d990601f702ec7a2df8",
+    "scientificName": "Stylops ater",
+    "canonicalName": "stylops_ater",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d990601f702ec7a1c3d",
+    "scientificName": "Talaridris mandibularis",
+    "canonicalName": "talaridris_mandibularis",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d990601f702ec7a1a2b",
+    "scientificName": "Tapinaspis wesmaeli",
+    "canonicalName": "tapinaspis_wesmaeli",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d990601f702ec7a13c9",
+    "scientificName": "Tinocallis ulmiparvifoliae",
+    "canonicalName": "tinocallis_ulmiparvifoliae",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  },
+  {
+    "_id": "68d12d9a0601f702ec7a4859",
+    "scientificName": "Trialeurodes packardi",
+    "canonicalName": "trialeurodes_packardi",
+    "genusVisibilityTag": "microscopic",
+    "isMicroscopic": true
+  }
+]

@@ -1,0 +1,1653 @@
+{
+  "finalStats": {
+    "total": 29,
+    "failed": 0,
+    "notFound": 3,
+    "top1Accuracy": "13.79",
+    "top3Accuracy": "68.97",
+    "top5Accuracy": "89.66",
+    "genusTop1Accuracy": "20.69",
+    "genusTop5Accuracy": "89.66",
+    "averageUniqueGeneraTop5": "4.28",
+    "averageGenusRank": "2.27",
+    "annRecall": "0.00",
+    "meanReciprocalRank": "0.4195",
+    "averageRank": "2.62",
+    "medianRank": "3.00",
+    "averageConfidenceGap": "-0.0647"
+  },
+  "detailedResults": [
+    {
+      "image": "unknown_dataset/apis_mellifera/Screenshot 2026-05-14 at 4.20.06 PM.png",
+      "trueInsect": "apis_mellifera",
+      "predictedInsect": "apis_mellifera",
+      "rank": 1,
+      "top1Score": 1,
+      "top2Score": 0.39030000000000004,
+      "confidenceGap": 0.6096999999999999,
+      "genusCorrectTop1": true,
+      "genusCorrectTop5": true,
+      "annContainedCorrect": false,
+      "trueGenus": "apis",
+      "predictedGenusTop1": "apis",
+      "predictedGeneraTop5": [
+        "apis",
+        "bombus",
+        "copestylum",
+        "diadasia",
+        "osmia"
+      ],
+      "uniqueGeneraCount": 5,
+      "genusRank": 1,
+      "predictions": [
+        "apis_mellifera",
+        "bombus_melanopygus",
+        "copestylum_melleum",
+        "diadasia_bituberculata",
+        "osmia_azteca"
+      ],
+      "scores": [
+        {
+          "canonicalName": "apis_mellifera",
+          "score": 1
+        },
+        {
+          "canonicalName": "bombus_melanopygus",
+          "score": 0.39030000000000004
+        },
+        {
+          "canonicalName": "copestylum_melleum",
+          "score": 0.2903
+        },
+        {
+          "canonicalName": "diadasia_bituberculata",
+          "score": 0.3125
+        },
+        {
+          "canonicalName": "osmia_azteca",
+          "score": 0.9098
+        }
+      ],
+      "gbifCity": "Morelia",
+      "gbifState": "Michoacán",
+      "gbifCountry": "Mexico",
+      "lat": 19.70078,
+      "lon": -101.18443
+    },
+    {
+      "image": "unknown_dataset/arilus_cristatus/Screenshot 2026-05-14 at 4.39.17 PM.png",
+      "trueInsect": "arilus_cristatus",
+      "predictedInsect": "arilus_cristatus",
+      "rank": 1,
+      "top1Score": 1,
+      "top2Score": 0.9128000000000001,
+      "confidenceGap": 0.08719999999999994,
+      "genusCorrectTop1": true,
+      "genusCorrectTop5": true,
+      "annContainedCorrect": false,
+      "trueGenus": "arilus",
+      "predictedGenusTop1": "arilus",
+      "predictedGeneraTop5": [
+        "arilus",
+        "atrachelus",
+        "repipta",
+        "rhipidia",
+        "sinea"
+      ],
+      "uniqueGeneraCount": 5,
+      "genusRank": 1,
+      "predictions": [
+        "arilus_cristatus",
+        "atrachelus_cinereus",
+        "repipta_taurus",
+        "rhipidia_domestica",
+        "sinea_diadema"
+      ],
+      "scores": [
+        {
+          "canonicalName": "arilus_cristatus",
+          "score": 1
+        },
+        {
+          "canonicalName": "atrachelus_cinereus",
+          "score": 0.9128000000000001
+        },
+        {
+          "canonicalName": "repipta_taurus",
+          "score": 0.9179999999999999
+        },
+        {
+          "canonicalName": "rhipidia_domestica",
+          "score": 0.9248000000000001
+        },
+        {
+          "canonicalName": "sinea_diadema",
+          "score": 0.6093999999999999
+        }
+      ],
+      "gbifCity": "Gainesville",
+      "gbifState": "Florida",
+      "gbifCountry": "United States of America",
+      "lat": 29.65163,
+      "lon": -82.32483
+    },
+    {
+      "image": "unknown_dataset/attacus_atlas/Screenshot 2026-05-14 at 4.35.14 PM.png",
+      "trueInsect": "attacus_atlas",
+      "predictedInsect": "antheraea_assamensis",
+      "rank": 2,
+      "top1Score": 0.924,
+      "top2Score": 1,
+      "confidenceGap": -0.07599999999999996,
+      "genusCorrectTop1": false,
+      "genusCorrectTop5": true,
+      "annContainedCorrect": false,
+      "trueGenus": "attacus",
+      "predictedGenusTop1": "antheraea",
+      "predictedGeneraTop5": [
+        "antheraea",
+        "attacus",
+        "daphnis",
+        "samia"
+      ],
+      "uniqueGeneraCount": 4,
+      "genusRank": 2,
+      "predictions": [
+        "antheraea_assamensis",
+        "attacus_atlas",
+        "daphnis_nerii",
+        "samia_cynthia",
+        "samia_wangi"
+      ],
+      "scores": [
+        {
+          "canonicalName": "antheraea_assamensis",
+          "score": 0.924
+        },
+        {
+          "canonicalName": "attacus_atlas",
+          "score": 1
+        },
+        {
+          "canonicalName": "daphnis_nerii",
+          "score": 0.955
+        },
+        {
+          "canonicalName": "samia_cynthia",
+          "score": 0.3712
+        },
+        {
+          "canonicalName": "samia_wangi",
+          "score": 0.386
+        }
+      ],
+      "gbifCity": "Basuo",
+      "gbifState": "Hainan",
+      "gbifCountry": "People's Republic of China",
+      "lat": 19.10267,
+      "lon": 108.66565
+    },
+    {
+      "image": "unknown_dataset/automeris_io/Screenshot 2026-05-14 at 9.00.18 PM.png",
+      "trueInsect": "automeris_io",
+      "predictedInsect": "acronicta_insularis",
+      "rank": 2,
+      "top1Score": 0.9290999999999999,
+      "top2Score": 1,
+      "confidenceGap": -0.07090000000000007,
+      "genusCorrectTop1": false,
+      "genusCorrectTop5": true,
+      "annContainedCorrect": false,
+      "trueGenus": "automeris",
+      "predictedGenusTop1": "acronicta",
+      "predictedGeneraTop5": [
+        "acronicta",
+        "automeris",
+        "emmelina",
+        "euclea",
+        "spilosoma"
+      ],
+      "uniqueGeneraCount": 5,
+      "genusRank": 2,
+      "predictions": [
+        "acronicta_insularis",
+        "automeris_io",
+        "emmelina_monodactyla",
+        "euclea_delphinii",
+        "spilosoma_dubia"
+      ],
+      "scores": [
+        {
+          "canonicalName": "acronicta_insularis",
+          "score": 0.9290999999999999
+        },
+        {
+          "canonicalName": "automeris_io",
+          "score": 1
+        },
+        {
+          "canonicalName": "emmelina_monodactyla",
+          "score": 0.9469
+        },
+        {
+          "canonicalName": "euclea_delphinii",
+          "score": 0.9449
+        },
+        {
+          "canonicalName": "spilosoma_dubia",
+          "score": 0.9281999999999999
+        }
+      ],
+      "gbifCity": "Palmer",
+      "gbifState": "Massachusetts",
+      "gbifCountry": "United States of America",
+      "lat": 42.15843,
+      "lon": -72.32869
+    },
+    {
+      "image": "unknown_dataset/charidotella_sexpunctata/Screenshot 2026-05-14 at 8.58.58 PM.png",
+      "trueInsect": "charidotella_sexpunctata",
+      "predictedInsect": "capraita_subvittata",
+      "rank": 3,
+      "top1Score": 0.9408,
+      "top2Score": 0.6076,
+      "confidenceGap": 0.33319999999999994,
+      "genusCorrectTop1": false,
+      "genusCorrectTop5": true,
+      "annContainedCorrect": false,
+      "trueGenus": "charidotella",
+      "predictedGenusTop1": "capraita",
+      "predictedGeneraTop5": [
+        "capraita",
+        "cassida",
+        "charidotella",
+        "physonota",
+        "sehirus"
+      ],
+      "uniqueGeneraCount": 5,
+      "genusRank": 3,
+      "predictions": [
+        "capraita_subvittata",
+        "cassida_rubiginosa",
+        "charidotella_sexpunctata",
+        "physonota_helianthi",
+        "sehirus_cinctus"
+      ],
+      "scores": [
+        {
+          "canonicalName": "capraita_subvittata",
+          "score": 0.9408
+        },
+        {
+          "canonicalName": "cassida_rubiginosa",
+          "score": 0.6076
+        },
+        {
+          "canonicalName": "charidotella_sexpunctata",
+          "score": 1
+        },
+        {
+          "canonicalName": "physonota_helianthi",
+          "score": 0.9378
+        },
+        {
+          "canonicalName": "sehirus_cinctus",
+          "score": 0.6048
+        }
+      ],
+      "gbifCity": "South Burlington",
+      "gbifState": "Vermont",
+      "gbifCountry": "United States of America",
+      "lat": 44.46699,
+      "lon": -73.17096
+    },
+    {
+      "image": "unknown_dataset/chrysis_angolensis/Screenshot 2026-05-14 at 8.38.37 PM.png",
+      "trueInsect": "chrysis_angolensis",
+      "predictedInsect": "chrysis_angolensis",
+      "rank": 1,
+      "top1Score": 1,
+      "top2Score": 0.9931,
+      "confidenceGap": 0.006900000000000017,
+      "genusCorrectTop1": true,
+      "genusCorrectTop5": true,
+      "annContainedCorrect": false,
+      "trueGenus": "chrysis",
+      "predictedGenusTop1": "chrysis",
+      "predictedGeneraTop5": [
+        "chrysis",
+        "lasioglossum",
+        "microdon",
+        "parancistrocerus"
+      ],
+      "uniqueGeneraCount": 4,
+      "genusRank": 1,
+      "predictions": [
+        "chrysis_angolensis",
+        "chrysis_conica",
+        "lasioglossum_reticulatum",
+        "microdon_fulgens",
+        "parancistrocerus_fulvipes"
+      ],
+      "scores": [
+        {
+          "canonicalName": "chrysis_angolensis",
+          "score": 1
+        },
+        {
+          "canonicalName": "chrysis_conica",
+          "score": 0.9931
+        },
+        {
+          "canonicalName": "lasioglossum_reticulatum",
+          "score": 0.9573
+        },
+        {
+          "canonicalName": "microdon_fulgens",
+          "score": 0.9656
+        },
+        {
+          "canonicalName": "parancistrocerus_fulvipes",
+          "score": 0.9838
+        }
+      ],
+      "gbifCity": "Gainesville",
+      "gbifState": "Florida",
+      "gbifCountry": "United States of America",
+      "lat": 29.65163,
+      "lon": -82.32483
+    },
+    {
+      "image": "unknown_dataset/chrysochroa_buqueti/Screenshot 2026-05-14 at 9.05.44 PM.png",
+      "trueInsect": "chrysochroa_buqueti",
+      "predictedInsect": "chrysaeglia_magnifica",
+      "rank": 2,
+      "top1Score": 0.3638,
+      "top2Score": 1,
+      "confidenceGap": -0.6362,
+      "genusCorrectTop1": false,
+      "genusCorrectTop5": true,
+      "annContainedCorrect": false,
+      "trueGenus": "chrysochroa",
+      "predictedGenusTop1": "chrysaeglia",
+      "predictedGeneraTop5": [
+        "chrysaeglia",
+        "chrysochroa"
+      ],
+      "uniqueGeneraCount": 2,
+      "genusRank": 2,
+      "predictions": [
+        "chrysaeglia_magnifica",
+        "chrysochroa_buqueti",
+        "chrysochroa_fulgens",
+        "chrysochroa_saundersii",
+        "chrysochroa_viridisplendens"
+      ],
+      "scores": [
+        {
+          "canonicalName": "chrysaeglia_magnifica",
+          "score": 0.3638
+        },
+        {
+          "canonicalName": "chrysochroa_buqueti",
+          "score": 1
+        },
+        {
+          "canonicalName": "chrysochroa_fulgens",
+          "score": 0.3539
+        },
+        {
+          "canonicalName": "chrysochroa_saundersii",
+          "score": 0.32130000000000003
+        },
+        {
+          "canonicalName": "chrysochroa_viridisplendens",
+          "score": 0.5921
+        }
+      ],
+      "gbifCity": "Klaeng",
+      "gbifState": "Rayong",
+      "gbifCountry": "Thailand",
+      "lat": 12.78,
+      "lon": 101.64912
+    },
+    {
+      "image": "unknown_dataset/cicindela_scutellaris/Screenshot 2026-05-14 at 5.06.18 PM.png",
+      "trueInsect": "cicindela_scutellaris",
+      "predictedInsect": "cicindela_hirticollis",
+      "rank": 3,
+      "top1Score": 0.9842,
+      "top2Score": 0.9953,
+      "confidenceGap": -0.011099999999999999,
+      "genusCorrectTop1": true,
+      "genusCorrectTop5": true,
+      "annContainedCorrect": false,
+      "trueGenus": "cicindela",
+      "predictedGenusTop1": "cicindela",
+      "predictedGeneraTop5": [
+        "cicindela"
+      ],
+      "uniqueGeneraCount": 1,
+      "genusRank": 1,
+      "predictions": [
+        "cicindela_hirticollis",
+        "cicindela_punctulata",
+        "cicindela_scutellaris",
+        "cicindela_splendida",
+        "cicindela_tranquebarica"
+      ],
+      "scores": [
+        {
+          "canonicalName": "cicindela_hirticollis",
+          "score": 0.9842
+        },
+        {
+          "canonicalName": "cicindela_punctulata",
+          "score": 0.9953
+        },
+        {
+          "canonicalName": "cicindela_scutellaris",
+          "score": 0.9945
+        },
+        {
+          "canonicalName": "cicindela_splendida",
+          "score": 1
+        },
+        {
+          "canonicalName": "cicindela_tranquebarica",
+          "score": 0.9773999999999999
+        }
+      ],
+      "gbifCity": "Bixby",
+      "gbifState": "Oklahoma",
+      "gbifCountry": "United States of America",
+      "lat": 35.94204,
+      "lon": -95.88332
+    },
+    {
+      "image": "unknown_dataset/corydalus_cornutus/Screenshot 2026-05-14 at 4.52.49 PM.png",
+      "trueInsect": "corydalus_cornutus",
+      "predictedInsect": "atlanticus_testaceus",
+      "rank": 2,
+      "top1Score": 0.578,
+      "top2Score": 1,
+      "confidenceGap": -0.42200000000000004,
+      "genusCorrectTop1": false,
+      "genusCorrectTop5": true,
+      "annContainedCorrect": false,
+      "trueGenus": "corydalus",
+      "predictedGenusTop1": "atlanticus",
+      "predictedGeneraTop5": [
+        "atlanticus",
+        "corydalus",
+        "dissosteira",
+        "euthochtha",
+        "manduca"
+      ],
+      "uniqueGeneraCount": 5,
+      "genusRank": 2,
+      "predictions": [
+        "atlanticus_testaceus",
+        "corydalus_cornutus",
+        "dissosteira_carolina",
+        "euthochtha_galeator",
+        "manduca_sexta"
+      ],
+      "scores": [
+        {
+          "canonicalName": "atlanticus_testaceus",
+          "score": 0.578
+        },
+        {
+          "canonicalName": "corydalus_cornutus",
+          "score": 1
+        },
+        {
+          "canonicalName": "dissosteira_carolina",
+          "score": 0.6547
+        },
+        {
+          "canonicalName": "euthochtha_galeator",
+          "score": 0.6083
+        },
+        {
+          "canonicalName": "manduca_sexta",
+          "score": 0.9712000000000001
+        }
+      ],
+      "gbifCity": "Asheville",
+      "gbifState": "North Carolina",
+      "gbifCountry": "United States of America",
+      "lat": 35.60095,
+      "lon": -82.55402
+    },
+    {
+      "image": "unknown_dataset/danaus_plexippus/Screenshot 2026-05-14 at 4.34.51 PM.png",
+      "trueInsect": "danaus_plexippus",
+      "predictedInsect": "bombus_nevadensis",
+      "rank": null,
+      "top1Score": 0.5971,
+      "top2Score": 0.6648999999999999,
+      "confidenceGap": -0.06779999999999997,
+      "genusCorrectTop1": false,
+      "genusCorrectTop5": null,
+      "annContainedCorrect": false,
+      "trueGenus": "danaus",
+      "predictedGenusTop1": "bombus",
+      "predictedGeneraTop5": [
+        "bombus",
+        "epargyreus",
+        "hyles",
+        "papilio",
+        "polites"
+      ],
+      "uniqueGeneraCount": 5,
+      "genusRank": null,
+      "predictions": [
+        "bombus_nevadensis",
+        "epargyreus_clarus",
+        "hyles_gallii",
+        "papilio_glaucus",
+        "polites_themistocles"
+      ],
+      "scores": [
+        {
+          "canonicalName": "bombus_nevadensis",
+          "score": 0.5971
+        },
+        {
+          "canonicalName": "epargyreus_clarus",
+          "score": 0.6648999999999999
+        },
+        {
+          "canonicalName": "hyles_gallii",
+          "score": 0.6009
+        },
+        {
+          "canonicalName": "papilio_glaucus",
+          "score": 1
+        },
+        {
+          "canonicalName": "polites_themistocles",
+          "score": 0.612
+        }
+      ],
+      "gbifCity": "Windsor",
+      "gbifState": "Ontario",
+      "gbifCountry": "Canada",
+      "lat": 42.30008,
+      "lon": -83.01654
+    },
+    {
+      "image": "unknown_dataset/drosophila_melanogaster/Screenshot 2026-05-14 at 4.28.13 PM.png",
+      "trueInsect": "drosophila_melanogaster",
+      "predictedInsect": "drosophila_busckii",
+      "rank": 3,
+      "top1Score": 0.9924,
+      "top2Score": 0.3898,
+      "confidenceGap": 0.6026,
+      "genusCorrectTop1": true,
+      "genusCorrectTop5": true,
+      "annContainedCorrect": false,
+      "trueGenus": "drosophila",
+      "predictedGenusTop1": "drosophila",
+      "predictedGeneraTop5": [
+        "drosophila",
+        "minettia"
+      ],
+      "uniqueGeneraCount": 2,
+      "genusRank": 1,
+      "predictions": [
+        "drosophila_busckii",
+        "drosophila_immigrans",
+        "drosophila_melanogaster",
+        "drosophila_simulans",
+        "minettia_inusta"
+      ],
+      "scores": [
+        {
+          "canonicalName": "drosophila_busckii",
+          "score": 0.9924
+        },
+        {
+          "canonicalName": "drosophila_immigrans",
+          "score": 0.3898
+        },
+        {
+          "canonicalName": "drosophila_melanogaster",
+          "score": 1
+        },
+        {
+          "canonicalName": "drosophila_simulans",
+          "score": 0.977
+        },
+        {
+          "canonicalName": "minettia_inusta",
+          "score": 0.3893
+        }
+      ],
+      "gbifCity": "Lausanne",
+      "gbifState": "Vaud",
+      "gbifCountry": "Switzerland",
+      "lat": 46.516,
+      "lon": 6.63282
+    },
+    {
+      "image": "unknown_dataset/dryocampa_rubicunda/Screenshot 2026-05-14 at 8.45.50 PM.png",
+      "trueInsect": "dryocampa_rubicunda",
+      "predictedInsect": "anisota_senatoria",
+      "rank": 3,
+      "top1Score": 0.6003000000000001,
+      "top2Score": 0.6388,
+      "confidenceGap": -0.03849999999999998,
+      "genusCorrectTop1": false,
+      "genusCorrectTop5": true,
+      "annContainedCorrect": false,
+      "trueGenus": "dryocampa",
+      "predictedGenusTop1": "anisota",
+      "predictedGeneraTop5": [
+        "anisota",
+        "dryocampa",
+        "malacosoma",
+        "plagodis"
+      ],
+      "uniqueGeneraCount": 4,
+      "genusRank": 2,
+      "predictions": [
+        "anisota_senatoria",
+        "anisota_virginiensis",
+        "dryocampa_rubicunda",
+        "malacosoma_disstria",
+        "plagodis_serinaria"
+      ],
+      "scores": [
+        {
+          "canonicalName": "anisota_senatoria",
+          "score": 0.6003000000000001
+        },
+        {
+          "canonicalName": "anisota_virginiensis",
+          "score": 0.6388
+        },
+        {
+          "canonicalName": "dryocampa_rubicunda",
+          "score": 1
+        },
+        {
+          "canonicalName": "malacosoma_disstria",
+          "score": 0.9453
+        },
+        {
+          "canonicalName": "plagodis_serinaria",
+          "score": 0.9307
+        }
+      ],
+      "gbifCity": "Petawawa",
+      "gbifState": "Ontario",
+      "gbifCountry": "Canada",
+      "lat": 45.89452,
+      "lon": -77.28007
+    },
+    {
+      "image": "unknown_dataset/ephemera_vulgata/Screenshot 2026-05-14 at 5.04.04 PM.png",
+      "trueInsect": "ephemera_vulgata",
+      "predictedInsect": "chrysopa_abbreviata",
+      "rank": null,
+      "top1Score": 0.5041,
+      "top2Score": 1,
+      "confidenceGap": -0.4959,
+      "genusCorrectTop1": false,
+      "genusCorrectTop5": null,
+      "annContainedCorrect": false,
+      "trueGenus": "ephemera",
+      "predictedGenusTop1": "chrysopa",
+      "predictedGeneraTop5": [
+        "chrysopa",
+        "chrysoperla",
+        "nineta",
+        "panorpa"
+      ],
+      "uniqueGeneraCount": 4,
+      "genusRank": null,
+      "predictions": [
+        "chrysopa_abbreviata",
+        "chrysopa_perla",
+        "chrysoperla_carnea",
+        "nineta_vittata",
+        "panorpa_alpina"
+      ],
+      "scores": [
+        {
+          "canonicalName": "chrysopa_abbreviata",
+          "score": 0.5041
+        },
+        {
+          "canonicalName": "chrysopa_perla",
+          "score": 1
+        },
+        {
+          "canonicalName": "chrysoperla_carnea",
+          "score": 0.988
+        },
+        {
+          "canonicalName": "nineta_vittata",
+          "score": 0.5141
+        },
+        {
+          "canonicalName": "panorpa_alpina",
+          "score": 0.5282
+        }
+      ],
+      "gbifCity": "Mikkeli",
+      "gbifState": "South Savo",
+      "gbifCountry": "Finland",
+      "lat": 61.68857,
+      "lon": 27.27227
+    },
+    {
+      "image": "unknown_dataset/euborellia_annulipes/Screenshot 2026-05-14 at 4.58.23 PM.png",
+      "trueInsect": "euborellia_annulipes",
+      "predictedInsect": "anisolabis_maritima",
+      "rank": 2,
+      "top1Score": 0.6125,
+      "top2Score": 1,
+      "confidenceGap": -0.38749999999999996,
+      "genusCorrectTop1": false,
+      "genusCorrectTop5": true,
+      "annContainedCorrect": false,
+      "trueGenus": "euborellia",
+      "predictedGenusTop1": "anisolabis",
+      "predictedGeneraTop5": [
+        "anisolabis",
+        "euborellia",
+        "forficula",
+        "ocypus",
+        "philonthus"
+      ],
+      "uniqueGeneraCount": 5,
+      "genusRank": 2,
+      "predictions": [
+        "anisolabis_maritima",
+        "euborellia_annulipes",
+        "forficula_dentata",
+        "ocypus_olens",
+        "philonthus_cognatus"
+      ],
+      "scores": [
+        {
+          "canonicalName": "anisolabis_maritima",
+          "score": 0.6125
+        },
+        {
+          "canonicalName": "euborellia_annulipes",
+          "score": 1
+        },
+        {
+          "canonicalName": "forficula_dentata",
+          "score": 0.6312
+        },
+        {
+          "canonicalName": "ocypus_olens",
+          "score": 0.6231
+        },
+        {
+          "canonicalName": "philonthus_cognatus",
+          "score": 0.6181
+        }
+      ],
+      "gbifCity": "Suisun",
+      "gbifState": "California",
+      "gbifCountry": "United States of America",
+      "lat": 38.23825,
+      "lon": -122.04024
+    },
+    {
+      "image": "unknown_dataset/euglossa_dilemma/Screenshot 2026-05-14 at 4.18.49 PM.png",
+      "trueInsect": "euglossa_dilemma",
+      "predictedInsect": "euglossa_dilemma",
+      "rank": 1,
+      "top1Score": 1,
+      "top2Score": 0.9526,
+      "confidenceGap": 0.0474,
+      "genusCorrectTop1": true,
+      "genusCorrectTop5": true,
+      "annContainedCorrect": false,
+      "trueGenus": "euglossa",
+      "predictedGenusTop1": "euglossa",
+      "predictedGeneraTop5": [
+        "euglossa",
+        "megaphorus",
+        "mischocyttarus",
+        "nomada",
+        "senopterina"
+      ],
+      "uniqueGeneraCount": 5,
+      "genusRank": 1,
+      "predictions": [
+        "euglossa_dilemma",
+        "megaphorus_minutus",
+        "mischocyttarus_mexicanus",
+        "nomada_fervida",
+        "senopterina_varia"
+      ],
+      "scores": [
+        {
+          "canonicalName": "euglossa_dilemma",
+          "score": 1
+        },
+        {
+          "canonicalName": "megaphorus_minutus",
+          "score": 0.9526
+        },
+        {
+          "canonicalName": "mischocyttarus_mexicanus",
+          "score": 0.9745
+        },
+        {
+          "canonicalName": "nomada_fervida",
+          "score": 0.9516
+        },
+        {
+          "canonicalName": "senopterina_varia",
+          "score": 0.9588
+        }
+      ],
+      "gbifCity": "Sarasota",
+      "gbifState": "Florida",
+      "gbifCountry": "United States of America",
+      "lat": 27.33643,
+      "lon": -82.53065
+    },
+    {
+      "image": "unknown_dataset/gastrophysa_viridula/Screenshot 2026-05-14 at 4.32.33 PM.png",
+      "trueInsect": "gastrophysa_viridula",
+      "predictedInsect": "chrysolina_graminis",
+      "rank": 3,
+      "top1Score": 0.9962000000000001,
+      "top2Score": 1,
+      "confidenceGap": -0.0037999999999999146,
+      "genusCorrectTop1": false,
+      "genusCorrectTop5": true,
+      "annContainedCorrect": false,
+      "trueGenus": "gastrophysa",
+      "predictedGenusTop1": "chrysolina",
+      "predictedGeneraTop5": [
+        "chrysolina",
+        "chrysomela",
+        "gastrophysa",
+        "phaedon",
+        "plagiosterna"
+      ],
+      "uniqueGeneraCount": 5,
+      "genusRank": 3,
+      "predictions": [
+        "chrysolina_graminis",
+        "chrysomela_populi",
+        "gastrophysa_viridula",
+        "phaedon_armoraciae",
+        "plagiosterna_aenea"
+      ],
+      "scores": [
+        {
+          "canonicalName": "chrysolina_graminis",
+          "score": 0.9962000000000001
+        },
+        {
+          "canonicalName": "chrysomela_populi",
+          "score": 1
+        },
+        {
+          "canonicalName": "gastrophysa_viridula",
+          "score": 0.9845999999999999
+        },
+        {
+          "canonicalName": "phaedon_armoraciae",
+          "score": 0.9551000000000001
+        },
+        {
+          "canonicalName": "plagiosterna_aenea",
+          "score": 0.6629999999999999
+        }
+      ],
+      "gbifCity": "York",
+      "gbifState": "England",
+      "gbifCountry": "United Kingdom",
+      "lat": 53.95763,
+      "lon": -1.08271
+    },
+    {
+      "image": "unknown_dataset/hemaris_thysbe/Screenshot 2026-05-14 at 8.40.30 PM.png",
+      "trueInsect": "hemaris_thysbe",
+      "predictedInsect": "ancyloxypha_numitor",
+      "rank": 4,
+      "top1Score": 0.9368000000000001,
+      "top2Score": 0.9133,
+      "confidenceGap": 0.023500000000000076,
+      "genusCorrectTop1": false,
+      "genusCorrectTop5": true,
+      "annContainedCorrect": false,
+      "trueGenus": "hemaris",
+      "predictedGenusTop1": "ancyloxypha",
+      "predictedGeneraTop5": [
+        "ancyloxypha",
+        "carmenta",
+        "hemaris",
+        "rhagonycha"
+      ],
+      "uniqueGeneraCount": 4,
+      "genusRank": 3,
+      "predictions": [
+        "ancyloxypha_numitor",
+        "carmenta_ithacae",
+        "hemaris_diffinis",
+        "hemaris_thysbe",
+        "rhagonycha_fulva"
+      ],
+      "scores": [
+        {
+          "canonicalName": "ancyloxypha_numitor",
+          "score": 0.9368000000000001
+        },
+        {
+          "canonicalName": "carmenta_ithacae",
+          "score": 0.9133
+        },
+        {
+          "canonicalName": "hemaris_diffinis",
+          "score": 0.9526
+        },
+        {
+          "canonicalName": "hemaris_thysbe",
+          "score": 1
+        },
+        {
+          "canonicalName": "rhagonycha_fulva",
+          "score": 0.6254
+        }
+      ],
+      "gbifCity": "South Burlington",
+      "gbifState": "Vermont",
+      "gbifCountry": "United States of America",
+      "lat": 44.46699,
+      "lon": -73.17096
+    },
+    {
+      "image": "unknown_dataset/hymenopus_coronatus/Screenshot 2026-05-14 at 8.34.04 PM.png",
+      "trueInsect": "hymenopus_coronatus",
+      "predictedInsect": "cephonodes_hylas",
+      "rank": 3,
+      "top1Score": 1,
+      "top2Score": 0.9608,
+      "confidenceGap": 0.03920000000000001,
+      "genusCorrectTop1": false,
+      "genusCorrectTop5": true,
+      "annContainedCorrect": false,
+      "trueGenus": "hymenopus",
+      "predictedGenusTop1": "cephonodes",
+      "predictedGeneraTop5": [
+        "cephonodes",
+        "ceratina",
+        "hymenopus",
+        "papilio",
+        "thyreus"
+      ],
+      "uniqueGeneraCount": 5,
+      "genusRank": 3,
+      "predictions": [
+        "cephonodes_hylas",
+        "ceratina_smaragdula",
+        "hymenopus_coronatus",
+        "papilio_castor",
+        "thyreus_himalayensis"
+      ],
+      "scores": [
+        {
+          "canonicalName": "cephonodes_hylas",
+          "score": 1
+        },
+        {
+          "canonicalName": "ceratina_smaragdula",
+          "score": 0.9608
+        },
+        {
+          "canonicalName": "hymenopus_coronatus",
+          "score": 0.9851000000000001
+        },
+        {
+          "canonicalName": "papilio_castor",
+          "score": 0.3097
+        },
+        {
+          "canonicalName": "thyreus_himalayensis",
+          "score": 0.9521
+        }
+      ],
+      "gbifCity": "Chiang Mai",
+      "gbifState": "Chiang Mai",
+      "gbifCountry": "Thailand",
+      "lat": 18.79038,
+      "lon": 98.98468
+    },
+    {
+      "image": "unknown_dataset/lepisma_saccharinum/Screenshot 2026-05-14 at 5.02.09 PM.png",
+      "trueInsect": "lepisma_saccharinum",
+      "predictedInsect": "anisolabis_maritima",
+      "rank": 2,
+      "top1Score": 0.5657,
+      "top2Score": 1,
+      "confidenceGap": -0.4343,
+      "genusCorrectTop1": false,
+      "genusCorrectTop5": true,
+      "annContainedCorrect": false,
+      "trueGenus": "lepisma",
+      "predictedGenusTop1": "anisolabis",
+      "predictedGeneraTop5": [
+        "anisolabis",
+        "lepisma",
+        "myrmecophilus",
+        "planuncus",
+        "thermobia"
+      ],
+      "uniqueGeneraCount": 5,
+      "genusRank": 2,
+      "predictions": [
+        "anisolabis_maritima",
+        "lepisma_saccharinum",
+        "myrmecophilus_oregonensis",
+        "planuncus_tingitanus",
+        "thermobia_domestica"
+      ],
+      "scores": [
+        {
+          "canonicalName": "anisolabis_maritima",
+          "score": 0.5657
+        },
+        {
+          "canonicalName": "lepisma_saccharinum",
+          "score": 1
+        },
+        {
+          "canonicalName": "myrmecophilus_oregonensis",
+          "score": 0.5285
+        },
+        {
+          "canonicalName": "planuncus_tingitanus",
+          "score": 0.5489
+        },
+        {
+          "canonicalName": "thermobia_domestica",
+          "score": 0.5622
+        }
+      ],
+      "gbifCity": "Seattle",
+      "gbifState": "Washington",
+      "gbifCountry": "United States of America",
+      "lat": 47.60621,
+      "lon": -122.33207
+    },
+    {
+      "image": "unknown_dataset/libellula_saturata/Screenshot 2026-05-14 at 4.42.22 PM.png",
+      "trueInsect": "libellula_saturata",
+      "predictedInsect": "erythrodiplax_basifusca",
+      "rank": 2,
+      "top1Score": 0.9725,
+      "top2Score": 1,
+      "confidenceGap": -0.02749999999999997,
+      "genusCorrectTop1": false,
+      "genusCorrectTop5": true,
+      "annContainedCorrect": false,
+      "trueGenus": "libellula",
+      "predictedGenusTop1": "erythrodiplax",
+      "predictedGeneraTop5": [
+        "erythrodiplax",
+        "libellula",
+        "paltothemis",
+        "remartinia",
+        "rhionaeschna"
+      ],
+      "uniqueGeneraCount": 5,
+      "genusRank": 2,
+      "predictions": [
+        "erythrodiplax_basifusca",
+        "libellula_saturata",
+        "paltothemis_lineatipes",
+        "remartinia_luteipennis",
+        "rhionaeschna_psilus"
+      ],
+      "scores": [
+        {
+          "canonicalName": "erythrodiplax_basifusca",
+          "score": 0.9725
+        },
+        {
+          "canonicalName": "libellula_saturata",
+          "score": 1
+        },
+        {
+          "canonicalName": "paltothemis_lineatipes",
+          "score": 0.9802
+        },
+        {
+          "canonicalName": "remartinia_luteipennis",
+          "score": 0.9645
+        },
+        {
+          "canonicalName": "rhionaeschna_psilus",
+          "score": 0.9656
+        }
+      ],
+      "gbifCity": "Tanque Verde",
+      "gbifState": "Arizona",
+      "gbifCountry": "United States of America",
+      "lat": 32.25174,
+      "lon": -110.73731
+    },
+    {
+      "image": "unknown_dataset/magicicada_septendecim/Screenshot 2026-05-14 at 4.35.52 PM.png",
+      "trueInsect": "magicicada_septendecim",
+      "predictedInsect": "chrysoperla_rufilabris",
+      "rank": 2,
+      "top1Score": 0.591,
+      "top2Score": 1,
+      "confidenceGap": -0.40900000000000003,
+      "genusCorrectTop1": false,
+      "genusCorrectTop5": true,
+      "annContainedCorrect": false,
+      "trueGenus": "magicicada",
+      "predictedGenusTop1": "chrysoperla",
+      "predictedGeneraTop5": [
+        "chrysoperla",
+        "magicicada",
+        "neotibicen",
+        "okanagana"
+      ],
+      "uniqueGeneraCount": 4,
+      "genusRank": 2,
+      "predictions": [
+        "chrysoperla_rufilabris",
+        "magicicada_septendecim",
+        "neotibicen_canicularis",
+        "neotibicen_tibicen",
+        "okanagana_rimosa"
+      ],
+      "scores": [
+        {
+          "canonicalName": "chrysoperla_rufilabris",
+          "score": 0.591
+        },
+        {
+          "canonicalName": "magicicada_septendecim",
+          "score": 1
+        },
+        {
+          "canonicalName": "neotibicen_canicularis",
+          "score": 0.6139
+        },
+        {
+          "canonicalName": "neotibicen_tibicen",
+          "score": 0.5976
+        },
+        {
+          "canonicalName": "okanagana_rimosa",
+          "score": 0.6112
+        }
+      ],
+      "gbifCity": "Barnstable",
+      "gbifState": "Massachusetts",
+      "gbifCountry": "United States of America",
+      "lat": 41.70011,
+      "lon": -70.29947
+    },
+    {
+      "image": "unknown_dataset/morpho_menelaus/Screenshot 2026-05-14 at 9.02.02 PM.png",
+      "trueInsect": "morpho_menelaus",
+      "predictedInsect": "battus_ingenuus",
+      "rank": 4,
+      "top1Score": 0.5935,
+      "top2Score": 0.9752,
+      "confidenceGap": -0.38169999999999993,
+      "genusCorrectTop1": false,
+      "genusCorrectTop5": true,
+      "annContainedCorrect": false,
+      "trueGenus": "morpho",
+      "predictedGenusTop1": "battus",
+      "predictedGeneraTop5": [
+        "battus",
+        "macrosoma",
+        "morpho"
+      ],
+      "uniqueGeneraCount": 3,
+      "genusRank": 3,
+      "predictions": [
+        "battus_ingenuus",
+        "macrosoma_lucivittata",
+        "morpho_helenor",
+        "morpho_menelaus",
+        "morpho_sulkowskyi"
+      ],
+      "scores": [
+        {
+          "canonicalName": "battus_ingenuus",
+          "score": 0.5935
+        },
+        {
+          "canonicalName": "macrosoma_lucivittata",
+          "score": 0.9752
+        },
+        {
+          "canonicalName": "morpho_helenor",
+          "score": 0.9993000000000001
+        },
+        {
+          "canonicalName": "morpho_menelaus",
+          "score": 1
+        },
+        {
+          "canonicalName": "morpho_sulkowskyi",
+          "score": 0.3533
+        }
+      ],
+      "gbifCity": "Puerto Francisco de Orellana",
+      "gbifState": "Orellana Province",
+      "gbifCountry": "Ecuador",
+      "lat": -0.44967,
+      "lon": -76.99724
+    },
+    {
+      "image": "unknown_dataset/periplaneta_americana/Screenshot 2026-05-14 at 4.41.18 PM.png",
+      "trueInsect": "periplaneta_americana",
+      "predictedInsect": "blatta_orientalis",
+      "rank": 3,
+      "top1Score": 0.5962,
+      "top2Score": 0.8464,
+      "confidenceGap": -0.2502000000000001,
+      "genusCorrectTop1": false,
+      "genusCorrectTop5": true,
+      "annContainedCorrect": false,
+      "trueGenus": "periplaneta",
+      "predictedGenusTop1": "blatta",
+      "predictedGeneraTop5": [
+        "blatta",
+        "moluchia",
+        "periplaneta",
+        "pseudomops",
+        "pycnoscelus"
+      ],
+      "uniqueGeneraCount": 5,
+      "genusRank": 3,
+      "predictions": [
+        "blatta_orientalis",
+        "moluchia_brevipennis",
+        "periplaneta_americana",
+        "pseudomops_septentrionalis",
+        "pycnoscelus_surinamensis"
+      ],
+      "scores": [
+        {
+          "canonicalName": "blatta_orientalis",
+          "score": 0.5962
+        },
+        {
+          "canonicalName": "moluchia_brevipennis",
+          "score": 0.8464
+        },
+        {
+          "canonicalName": "periplaneta_americana",
+          "score": 1
+        },
+        {
+          "canonicalName": "pseudomops_septentrionalis",
+          "score": 0.6037
+        },
+        {
+          "canonicalName": "pycnoscelus_surinamensis",
+          "score": 0.7304
+        }
+      ],
+      "gbifCity": "San Antonio",
+      "gbifState": "Valparaiso",
+      "gbifCountry": "United States of America",
+      "lat": -33.59473,
+      "lon": -71.60746
+    },
+    {
+      "image": "unknown_dataset/pezotettix_giornae/Screenshot 2026-05-14 at 4.51.01 PM.png",
+      "trueInsect": "pezotettix_giornae",
+      "predictedInsect": "aiolopus_strepens",
+      "rank": 3,
+      "top1Score": 0.995,
+      "top2Score": 0.9886,
+      "confidenceGap": 0.006399999999999961,
+      "genusCorrectTop1": false,
+      "genusCorrectTop5": true,
+      "annContainedCorrect": false,
+      "trueGenus": "pezotettix",
+      "predictedGenusTop1": "aiolopus",
+      "predictedGeneraTop5": [
+        "aiolopus",
+        "anacridium",
+        "pezotettix",
+        "sphingonotus"
+      ],
+      "uniqueGeneraCount": 4,
+      "genusRank": 3,
+      "predictions": [
+        "aiolopus_strepens",
+        "anacridium_aegyptium",
+        "pezotettix_giornae",
+        "sphingonotus_caerulans",
+        "sphingonotus_rubescens"
+      ],
+      "scores": [
+        {
+          "canonicalName": "aiolopus_strepens",
+          "score": 0.995
+        },
+        {
+          "canonicalName": "anacridium_aegyptium",
+          "score": 0.9886
+        },
+        {
+          "canonicalName": "pezotettix_giornae",
+          "score": 1
+        },
+        {
+          "canonicalName": "sphingonotus_caerulans",
+          "score": 0.6103999999999999
+        },
+        {
+          "canonicalName": "sphingonotus_rubescens",
+          "score": 0.9728
+        }
+      ],
+      "gbifCity": "Portimão",
+      "gbifState": "Faro",
+      "gbifCountry": "Portugal",
+      "lat": 37.13856,
+      "lon": -8.53775
+    },
+    {
+      "image": "unknown_dataset/phymateus_viridipes/Screenshot 2026-05-14 at 8.43.07 PM.png",
+      "trueInsect": "phymateus_viridipes",
+      "predictedInsect": "cymatomera_denticollis",
+      "rank": 4,
+      "top1Score": 0.3194,
+      "top2Score": 0.381,
+      "confidenceGap": -0.06159999999999999,
+      "genusCorrectTop1": false,
+      "genusCorrectTop5": true,
+      "annContainedCorrect": false,
+      "trueGenus": "phymateus",
+      "predictedGenusTop1": "cymatomera",
+      "predictedGeneraTop5": [
+        "cymatomera",
+        "elymnias",
+        "phymateus",
+        "polyspilota"
+      ],
+      "uniqueGeneraCount": 4,
+      "genusRank": 3,
+      "predictions": [
+        "cymatomera_denticollis",
+        "elymnias_bammakoo",
+        "phymateus_saxosus",
+        "phymateus_viridipes",
+        "polyspilota_aeruginosa"
+      ],
+      "scores": [
+        {
+          "canonicalName": "cymatomera_denticollis",
+          "score": 0.3194
+        },
+        {
+          "canonicalName": "elymnias_bammakoo",
+          "score": 0.381
+        },
+        {
+          "canonicalName": "phymateus_saxosus",
+          "score": 0.22760000000000002
+        },
+        {
+          "canonicalName": "phymateus_viridipes",
+          "score": 1
+        },
+        {
+          "canonicalName": "polyspilota_aeruginosa",
+          "score": 0.434
+        }
+      ],
+      "gbifCity": "Lilongwe",
+      "gbifState": "Central Region",
+      "gbifCountry": "Malawi",
+      "lat": -13.96692,
+      "lon": 33.78725
+    },
+    {
+      "image": "unknown_dataset/pulchriphyllium_bioculatum/Screenshot 2026-05-14 at 8.55.54 PM.png",
+      "trueInsect": "pulchriphyllium_bioculatum",
+      "predictedInsect": "eudocima_hypermnestra",
+      "rank": 4,
+      "top1Score": 0.6095,
+      "top2Score": 0.6261,
+      "confidenceGap": -0.016599999999999948,
+      "genusCorrectTop1": false,
+      "genusCorrectTop5": true,
+      "annContainedCorrect": false,
+      "trueGenus": "pulchriphyllium",
+      "predictedGenusTop1": "eudocima",
+      "predictedGeneraTop5": [
+        "eudocima",
+        "heteropteryx",
+        "praesetora",
+        "pulchriphyllium",
+        "radhica"
+      ],
+      "uniqueGeneraCount": 5,
+      "genusRank": 4,
+      "predictions": [
+        "eudocima_hypermnestra",
+        "heteropteryx_dilatata",
+        "praesetora_divergens",
+        "pulchriphyllium_bioculatum",
+        "radhica_elisabethae"
+      ],
+      "scores": [
+        {
+          "canonicalName": "eudocima_hypermnestra",
+          "score": 0.6095
+        },
+        {
+          "canonicalName": "heteropteryx_dilatata",
+          "score": 0.6261
+        },
+        {
+          "canonicalName": "praesetora_divergens",
+          "score": 0.5835
+        },
+        {
+          "canonicalName": "pulchriphyllium_bioculatum",
+          "score": 1
+        },
+        {
+          "canonicalName": "radhica_elisabethae",
+          "score": 0.9591
+        }
+      ],
+      "gbifCity": "Ron Phibun",
+      "gbifState": "Nakhon Si Thammarat",
+      "gbifCountry": "Thailand",
+      "lat": 8.17911,
+      "lon": 99.85425
+    },
+    {
+      "image": "unknown_dataset/reticulitermes_flavipes/Screenshot 2026-05-14 at 4.55.12 PM.png",
+      "trueInsect": "reticulitermes_flavipes",
+      "predictedInsect": "lasius_americanus",
+      "rank": 4,
+      "top1Score": 0.6283,
+      "top2Score": 0.3826,
+      "confidenceGap": 0.24569999999999997,
+      "genusCorrectTop1": false,
+      "genusCorrectTop5": true,
+      "annContainedCorrect": false,
+      "trueGenus": "reticulitermes",
+      "predictedGenusTop1": "lasius",
+      "predictedGeneraTop5": [
+        "lasius",
+        "pheidole",
+        "reticulitermes",
+        "solenopsis"
+      ],
+      "uniqueGeneraCount": 4,
+      "genusRank": 3,
+      "predictions": [
+        "lasius_americanus",
+        "lasius_claviger",
+        "pheidole_tysoni",
+        "reticulitermes_flavipes",
+        "solenopsis_molesta"
+      ],
+      "scores": [
+        {
+          "canonicalName": "lasius_americanus",
+          "score": 0.6283
+        },
+        {
+          "canonicalName": "lasius_claviger",
+          "score": 0.3826
+        },
+        {
+          "canonicalName": "pheidole_tysoni",
+          "score": 0.6364
+        },
+        {
+          "canonicalName": "reticulitermes_flavipes",
+          "score": 1
+        },
+        {
+          "canonicalName": "solenopsis_molesta",
+          "score": 0.6483
+        }
+      ],
+      "gbifCity": "Fayetteville",
+      "gbifState": "Arkansas",
+      "gbifCountry": "United States of America",
+      "lat": 36.06258,
+      "lon": -94.15743
+    },
+    {
+      "image": "unknown_dataset/scarabaeus_sacer/Screenshot 2026-05-14 at 4.32.57 PM.png",
+      "trueInsect": "scarabaeus_sacer",
+      "predictedInsect": "dermestes_sardous",
+      "rank": null,
+      "top1Score": 1,
+      "top2Score": 0.6223,
+      "confidenceGap": 0.37770000000000004,
+      "genusCorrectTop1": false,
+      "genusCorrectTop5": null,
+      "annContainedCorrect": false,
+      "trueGenus": "scarabaeus",
+      "predictedGenusTop1": "dermestes",
+      "predictedGeneraTop5": [
+        "dermestes",
+        "licinus",
+        "pterostichus",
+        "sisyphus",
+        "timarcha"
+      ],
+      "uniqueGeneraCount": 5,
+      "genusRank": null,
+      "predictions": [
+        "dermestes_sardous",
+        "licinus_punctatulus",
+        "pterostichus_madidus",
+        "sisyphus_schaefferi",
+        "timarcha_tenebricosa"
+      ],
+      "scores": [
+        {
+          "canonicalName": "dermestes_sardous",
+          "score": 1
+        },
+        {
+          "canonicalName": "licinus_punctatulus",
+          "score": 0.6223
+        },
+        {
+          "canonicalName": "pterostichus_madidus",
+          "score": 0.3553
+        },
+        {
+          "canonicalName": "sisyphus_schaefferi",
+          "score": 0.6467
+        },
+        {
+          "canonicalName": "timarcha_tenebricosa",
+          "score": 0.3552
+        }
+      ],
+      "gbifCity": "Colmenar Viejo",
+      "gbifState": "Madrid",
+      "gbifCountry": "Spain",
+      "lat": 40.65909,
+      "lon": -3.76762
+    },
+    {
+      "image": "unknown_dataset/sphaerocoris_annulus/Screenshot 2026-05-14 at 8.32.37 PM.png",
+      "trueInsect": "sphaerocoris_annulus",
+      "predictedInsect": "cantao_ocellatus",
+      "rank": 4,
+      "top1Score": 0.4415,
+      "top2Score": 0.9056000000000001,
+      "confidenceGap": -0.46410000000000007,
+      "genusCorrectTop1": false,
+      "genusCorrectTop5": true,
+      "annContainedCorrect": false,
+      "trueGenus": "sphaerocoris",
+      "predictedGenusTop1": "cantao",
+      "predictedGeneraTop5": [
+        "cantao",
+        "cheilomenes",
+        "porphyronota",
+        "sphaerocoris",
+        "spilostethus"
+      ],
+      "uniqueGeneraCount": 5,
+      "genusRank": 4,
+      "predictions": [
+        "cantao_ocellatus",
+        "cheilomenes_lunata",
+        "porphyronota_hebraea",
+        "sphaerocoris_annulus",
+        "spilostethus_pandurus"
+      ],
+      "scores": [
+        {
+          "canonicalName": "cantao_ocellatus",
+          "score": 0.4415
+        },
+        {
+          "canonicalName": "cheilomenes_lunata",
+          "score": 0.9056000000000001
+        },
+        {
+          "canonicalName": "porphyronota_hebraea",
+          "score": 0.8814
+        },
+        {
+          "canonicalName": "sphaerocoris_annulus",
+          "score": 1
+        },
+        {
+          "canonicalName": "spilostethus_pandurus",
+          "score": 0.467
+        }
+      ],
+      "gbifCity": "Kayonza",
+      "gbifState": "Eastern Province",
+      "gbifCountry": "Rwanda",
+      "lat": -1.9509,
+      "lon": 30.5205
+    }
+  ]
+}

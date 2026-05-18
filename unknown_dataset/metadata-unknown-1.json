@@ -1,0 +1,263 @@
+[
+  {
+    "canonicalName": "apis_mellifera",
+    "localPath": "unknown_dataset/apis_mellifera/Screenshot 2026-05-14 at 4.20.06 PM.png",
+    "gbifCity": "Morelia",
+    "gbifState": "Michoacán",
+    "gbifCountry": "Mexico",
+    "lat": 19.70078,
+    "lon": -101.18443
+  },
+  {
+    "canonicalName": "arilus_cristatus",
+    "localPath": "unknown_dataset/arilus_cristatus/Screenshot 2026-05-14 at 4.39.17 PM.png",
+    "gbifCity": "Gainesville",
+    "gbifState": "Florida",
+    "gbifCountry": "United States of America",
+    "lat": 29.65163,
+    "lon": -82.32483
+  },
+  {
+    "canonicalName": "attacus_atlas",
+    "localPath": "unknown_dataset/attacus_atlas/Screenshot 2026-05-14 at 4.35.14 PM.png",
+    "gbifCity": "Basuo",
+    "gbifState": "Hainan",
+    "gbifCountry": "People's Republic of China",
+    "lat": 19.10267,
+    "lon": 108.66565
+  },
+  {
+    "canonicalName": "automeris_io",
+    "localPath": "unknown_dataset/automeris_io/Screenshot 2026-05-14 at 9.00.18 PM.png",
+    "gbifCity": "Palmer",
+    "gbifState": "Massachusetts",
+    "gbifCountry": "United States of America",
+    "lat": 42.15843,
+    "lon": -72.32869
+  },
+  {
+    "canonicalName": "charidotella_sexpunctata",
+    "localPath": "unknown_dataset/charidotella_sexpunctata/Screenshot 2026-05-14 at 8.58.58 PM.png",
+    "gbifCity": "South Burlington",
+    "gbifState": "Vermont",
+    "gbifCountry": "United States of America",
+    "lat": 44.46699,
+    "lon": -73.17096
+  },
+  {
+    "canonicalName": "chrysis_angolensis",
+    "localPath": "unknown_dataset/chrysis_angolensis/Screenshot 2026-05-14 at 8.38.37 PM.png",
+    "gbifCity": "Gainesville",
+    "gbifState": "Florida",
+    "gbifCountry": "United States of America",
+    "lat": 29.65163,
+    "lon": -82.32483
+  },
+  {
+    "canonicalName": "chrysochroa_buqueti",
+    "localPath": "unknown_dataset/chrysochroa_buqueti/Screenshot 2026-05-14 at 9.05.44 PM.png",
+    "gbifCity": "Klaeng",
+    "gbifState": "Rayong",
+    "gbifCountry": "Thailand",
+    "lat": 12.78,
+    "lon": 101.64912
+  },
+  {
+    "canonicalName": "cicindela_scutellaris",
+    "localPath": "unknown_dataset/cicindela_scutellaris/Screenshot 2026-05-14 at 5.06.18 PM.png",
+    "gbifCity": "Bixby",
+    "gbifState": "Oklahoma",
+    "gbifCountry": "United States of America",
+    "lat": 35.94204,
+    "lon": -95.88332
+  },
+  {
+    "canonicalName": "corydalus_cornutus",
+    "localPath": "unknown_dataset/corydalus_cornutus/Screenshot 2026-05-14 at 4.52.49 PM.png",
+    "gbifCity": "Asheville",
+    "gbifState": "North Carolina",
+    "gbifCountry": "United States of America",
+    "lat": 35.60095,
+    "lon": -82.55402
+  },
+  {
+    "canonicalName": "danaus_plexippus",
+    "localPath": "unknown_dataset/danaus_plexippus/Screenshot 2026-05-14 at 4.34.51 PM.png",
+    "gbifCity": "Windsor",
+    "gbifState": "Ontario",
+    "gbifCountry": "Canada",
+    "lat": 42.30008,
+    "lon": -83.01654
+  },
+  {
+    "canonicalName": "drosophila_melanogaster",
+    "localPath": "unknown_dataset/drosophila_melanogaster/Screenshot 2026-05-14 at 4.28.13 PM.png",
+    "gbifCity": "Lausanne",
+    "gbifState": "Vaud",
+    "gbifCountry": "Switzerland",
+    "lat": 46.516,
+    "lon": 6.63282
+  },
+  {
+    "canonicalName": "dryocampa_rubicunda",
+    "localPath": "unknown_dataset/dryocampa_rubicunda/Screenshot 2026-05-14 at 8.45.50 PM.png",
+    "gbifCity": "Petawawa",
+    "gbifState": "Ontario",
+    "gbifCountry": "Canada",
+    "lat": 45.89452,
+    "lon": -77.28007
+  },
+  {
+    "canonicalName": "ephemera_vulgata",
+    "localPath": "unknown_dataset/ephemera_vulgata/Screenshot 2026-05-14 at 5.04.04 PM.png",
+    "gbifCity": "Mikkeli",
+    "gbifState": "South Savo",
+    "gbifCountry": "Finland",
+    "lat": 61.68857,
+    "lon": 27.27227
+  },
+  {
+    "canonicalName": "euborellia_annulipes",
+    "localPath": "unknown_dataset/euborellia_annulipes/Screenshot 2026-05-14 at 4.58.23 PM.png",
+    "gbifCity": "Suisun",
+    "gbifState": "California",
+    "gbifCountry": "United States of America",
+    "lat": 38.23825,
+    "lon": -122.04024
+  },
+  {
+    "canonicalName": "euglossa_dilemma",
+    "localPath": "unknown_dataset/euglossa_dilemma/Screenshot 2026-05-14 at 4.18.49 PM.png",
+    "gbifCity": "Sarasota",
+    "gbifState": "Florida",
+    "gbifCountry": "United States of America",
+    "lat": 27.33643,
+    "lon": -82.53065
+  },
+  {
+    "canonicalName": "gastrophysa_viridula",
+    "localPath": "unknown_dataset/gastrophysa_viridula/Screenshot 2026-05-14 at 4.32.33 PM.png",
+    "gbifCity": "York",
+    "gbifState": "England",
+    "gbifCountry": "United Kingdom",
+    "lat": 53.95763,
+    "lon": -1.08271
+  },
+  {
+    "canonicalName": "hemaris_thysbe",
+    "localPath": "unknown_dataset/hemaris_thysbe/Screenshot 2026-05-14 at 8.40.30 PM.png",
+    "gbifCity": "South Burlington",
+    "gbifState": "Vermont",
+    "gbifCountry": "United States of America",
+    "lat": 44.46699,
+    "lon": -73.17096
+  },
+  {
+    "canonicalName": "hymenopus_coronatus",
+    "localPath": "unknown_dataset/hymenopus_coronatus/Screenshot 2026-05-14 at 8.34.04 PM.png",
+    "gbifCity": "Chiang Mai",
+    "gbifState": "Chiang Mai",
+    "gbifCountry": "Thailand",
+    "lat": 18.79038,
+    "lon": 98.98468
+  },
+  {
+    "canonicalName": "lepisma_saccharinum",
+    "localPath": "unknown_dataset/lepisma_saccharinum/Screenshot 2026-05-14 at 5.02.09 PM.png",
+    "gbifCity": "Seattle",
+    "gbifState": "Washington",
+    "gbifCountry": "United States of America",
+    "lat": 47.60621,
+    "lon": -122.33207
+  },
+  {
+    "canonicalName": "libellula_saturata",
+    "localPath": "unknown_dataset/libellula_saturata/Screenshot 2026-05-14 at 4.42.22 PM.png",
+    "gbifCity": "Tanque Verde",
+    "gbifState": "Arizona",
+    "gbifCountry": "United States of America",
+    "lat": 32.25174,
+    "lon": -110.73731
+  },
+  {
+    "canonicalName": "magicicada_septendecim",
+    "localPath": "unknown_dataset/magicicada_septendecim/Screenshot 2026-05-14 at 4.35.52 PM.png",
+    "gbifCity": "Barnstable",
+    "gbifState": "Massachusetts",
+    "gbifCountry": "United States of America",
+    "lat": 41.70011,
+    "lon": -70.29947
+  },
+  {
+    "canonicalName": "morpho_menelaus",
+    "localPath": "unknown_dataset/morpho_menelaus/Screenshot 2026-05-14 at 9.02.02 PM.png",
+    "gbifCity": "Puerto Francisco de Orellana",
+    "gbifState": "Orellana Province",
+    "gbifCountry": "Ecuador",
+    "lat": -0.44967,
+    "lon": -76.99724
+  },
+  {
+    "canonicalName": "periplaneta_americana",
+    "localPath": "unknown_dataset/periplaneta_americana/Screenshot 2026-05-14 at 4.41.18 PM.png",
+    "gbifCity": "San Antonio",
+    "gbifState": "Valparaiso",
+    "gbifCountry": "United States of America",
+    "lat": -33.59473,
+    "lon": -71.60746
+  },
+  {
+    "canonicalName": "pezotettix_giornae",
+    "localPath": "unknown_dataset/pezotettix_giornae/Screenshot 2026-05-14 at 4.51.01 PM.png",
+    "gbifCity": "Portimão",
+    "gbifState": "Faro",
+    "gbifCountry": "Portugal",
+    "lat": 37.13856,
+    "lon": -8.53775
+  },
+  {
+    "canonicalName": "phymateus_viridipes",
+    "localPath": "unknown_dataset/phymateus_viridipes/Screenshot 2026-05-14 at 8.43.07 PM.png",
+    "gbifCity": "Lilongwe",
+    "gbifState": "Central Region",
+    "gbifCountry": "Malawi",
+    "lat": -13.96692,
+    "lon": 33.78725
+  },
+  {
+    "canonicalName": "pulchriphyllium_bioculatum",
+    "localPath": "unknown_dataset/pulchriphyllium_bioculatum/Screenshot 2026-05-14 at 8.55.54 PM.png",
+    "gbifCity": "Ron Phibun",
+    "gbifState": "Nakhon Si Thammarat",
+    "gbifCountry": "Thailand",
+    "lat": 8.17911,
+    "lon": 99.85425
+  },
+  {
+    "canonicalName": "reticulitermes_flavipes",
+    "localPath": "unknown_dataset/reticulitermes_flavipes/Screenshot 2026-05-14 at 4.55.12 PM.png",
+    "gbifCity": "Fayetteville",
+    "gbifState": "Arkansas",
+    "gbifCountry": "United States of America",
+    "lat": 36.06258,
+    "lon": -94.15743
+  },
+  {
+    "canonicalName": "scarabaeus_sacer",
+    "localPath": "unknown_dataset/scarabaeus_sacer/Screenshot 2026-05-14 at 4.32.57 PM.png",
+    "gbifCity": "Colmenar Viejo",
+    "gbifState": "Madrid",
+    "gbifCountry": "Spain",
+    "lat": 40.65909,
+    "lon": -3.76762
+  },
+  {
+    "canonicalName": "sphaerocoris_annulus",
+    "localPath": "unknown_dataset/sphaerocoris_annulus/Screenshot 2026-05-14 at 8.32.37 PM.png",
+    "gbifCity": "Kayonza",
+    "gbifState": "Eastern Province",
+    "gbifCountry": "Rwanda",
+    "lat": -1.9509,
+    "lon": 30.5205
+  }
+]
